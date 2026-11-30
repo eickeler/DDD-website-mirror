@@ -191,8 +191,8 @@
         <li>Support for multiple debuggers, with active development focused on GDB and CUDA-GDB</li>
       </ul>
       <p>
-        The current stable version is <strong>3.4.1</strong>. For more information
-        (and more screenshots), see the <a href="manual/index.html">DDD Manual</a>.
+        The current stable version is <strong>3.5.0</strong>. For more information
+        (and more screenshots), see the <a href="manual/ddd.html">DDD Manual</a>.
       </p>
 
       <div class="screenshot-strip">
@@ -207,25 +207,13 @@
       <h2>DDD News</h2>
       <ul>
         <li>
-          <strong>(2026/11/01) DDD 3.5.0 with a modernized GUI is in preparation.</strong>
-          The screenshots on this page show the new look of the upcoming release.
+          <strong>(2026/11/01) DDD 3.5.0 with a modernized GUI is available at <a href="https://ftp.gnu.org/gnu/ddd/">ftp.gnu.org</a>.</strong>
+          The screenshots on this page show the new look.
         </li>
         <li>
           <strong>(2025/11/01) Switched version control from Subversion (SVN) to Git.</strong>
           Active development now uses Git repositories on Savannah and the Git mirror on GitHub.
         </li>
-        <li>
-          <strong>(2024/08/12) Final release of ddd-3.4.1 is available from <a href="https://ftp.gnu.org/gnu/ddd/">ftp.gnu.org</a>.</strong>
-        </li>
-        <li>
-          <strong>(2023/05/10) Final release of ddd-3.4.0 is available from <a href="https://ftp.gnu.org/gnu/ddd/">ftp.gnu.org</a>.</strong>
-        </li>
-        <li>
-          <strong>(2023/04/05) Release candidate 3.4.0-rc2 is available from <a href="https://alpha.gnu.org/gnu/ddd/">alpha.gnu.org</a>.</strong>
-          The build process of DDD is streamlined and updated to current versions of the toolchain.
-          The interfaces to inferior debuggers (GDB and remake) and to Gnuplot are updated.
-        </li>
-        <li><strong>(2021/07/30) Michael Eager and Stefan Eickeler are the new maintainers of DDD.</strong></li>
         <li><strong><a href="news.html">Older News</a>.</strong></li>
       </ul>
     </section>
@@ -274,23 +262,10 @@
         <li><strong>macOS (MacPorts):</strong> <code>sudo port install ddd</code></li>
       </ul>
 
-      <p>For Ubuntu 24.04, a nightly DDD package is available as a <code>.deb</code> file:</p>
-      <ul>
-        <li>
-          <a href="https://github.com/eickeler/DDD-workflows/releases/download/nightly-20251106/ddd-nightly-20251106_3.4.1+git_amd64.deb">
-            ddd-nightly-20251106_3.4.1+git_amd64.deb
-          </a>
-        </li>
-      </ul>
+      <p><strong>Installable packages</strong> for RHEL, Ubuntu, and OpenSUSE, as well as an 
+      AppImage release, are available at 
+      <a href="https://github.com/eickeler/DDD-workflows/releases">https://github.com/eickeler/DDD-workflows/releases</a></p>
 
-      <pre class="command">sudo dpkg -i ddd-nightly-20251106_3.4.1+git_amd64.deb
-sudo apt-get install -f</pre>
-
-      <p>
-        Recent Debian releases do not ship a current DDD package. On Debian, build from
-        source or use a compatible <code>.deb</code> from the
-        <a href="https://github.com/eickeler/DDD-workflows/releases">GitHub releases</a> page.
-      </p>
     </section>
 
     <section id="building">
@@ -303,10 +278,11 @@ sudo apt-get install -f</pre>
       </p>
 
       <p>The typical build steps are:</p>
-      <pre class="command">wget https://ftp.gnu.org/gnu/ddd/ddd-3.4.1.tar.gz
-tar -xzf ddd-3.4.1.tar.gz
-cd ddd-3.4.1
-./configure
+      <pre class="command">wget https://ftp.gnu.org/gnu/ddd/ddd-3.5.0.tar.gz
+tar -xzf ddd-3.5.0.tar.gz
+mkdir build-3.5.0
+cd build-3.5.0
+../ddd-3.5.0/configure
 make
 sudo make install</pre>
 
@@ -399,7 +375,7 @@ sudo make install</pre>
       <ul>
         <li>
           If you are still using DDD version 3.3.12 (more than 17 years old),
-          please first upgrade to the current stable version 3.4.1
+          please first upgrade to the current stable version 3.5.0
           (see <a href="index.html#getting">Where do I get DDD source?</a>)
           and check whether the problem still occurs.
         </li>
@@ -411,7 +387,7 @@ sudo make install</pre>
         </li>
         <li>
           Please read the section “Bugs and How to Report Them” toward
-          the end of the <a href="manual/index.html">DDD Manual</a>.
+          the end of the <a href="manual/ddd.html">DDD Manual</a>.
         </li>
         <li>
           Be sure to include a copy of your <samp>~/.ddd/log</samp> file,
